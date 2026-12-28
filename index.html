@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زما لومړنی اپلیکیشن</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; background: #1e293b; color: white; padding-top: 80px; }
+    h1 { font-size: 60px; margin: 20px 0; color: #38bdf8; }
+    button { font-size: 24px; padding: 15px 40px; border: none; border-radius: 12px; background: #22c55e; color: white; cursor: pointer; }
+    .reset { background: #ef4444; font-size: 16px; padding: 10px 20px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h2>ډیجیټل تسبیح</h2>
+  <h1 id="count">0</h1>
+  <button onclick="add()">شمېرل (+1)</button><br>
+  <button class="reset" onclick="reset()">بیا پیل (0)</button>
+
+  <script>
+    let c = 0;
+    function add() { c++; document.getElementById('count').innerText = c; }
+    function reset() { c = 0; document.getElementById('count').innerText = c; }
+  </script>
+</body>
+</html>
